@@ -20,4 +20,4 @@ property@    name, age, payment, date, degree, favorate......
 **Remark**:  
 _Properties of a Data Application is the very first thing need to be clear when start to design and  program in old days. But now, the data types variants much more frequently than before, no one has the capability to know the future category a bunch of data belongs to._
 
-_This is what the industry called ** Scalability** and **Flexibility**, an advantage of NoSQL database._
+_This is what the industry calls ** Scalability** and **Flexibility**, an advantage of NoSQL database._
