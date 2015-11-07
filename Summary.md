@@ -1,4 +1,4 @@
-Hence we can see LunarBase is a NoSQL database, not merely a key-value store or a cache solution.  It is:
+We publish LunarBase as a doc-oriented NoSQL database, not merely a key-value store or a cache solution.  It is:
 
 1. with persistent DB storage;
 
