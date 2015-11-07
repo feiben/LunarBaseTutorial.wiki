@@ -4,6 +4,6 @@ For any server-end middle ware, stability is the most important thing. A well de
 2) has an upper bound of memory consumption  
 3) produces no memory fragments, even after billions of alloc/free  
  
-LunarMMU is not a memory system for general purpose. It is for LunarBase and cache only. There is a price payed for the above three advantages. The memory occupation will be little more bigger than it is really needed.  
+LunarMMU is not a memory system for general purpose. It is for LunarBase and cache only. There is a price payed for the above three advantages. The memory occupation will be little more bigger than that is really needed.  
 
-But as the plummet of hard disk price, so is the memory price. The design is worthy.
+But as the plummet of hard disk price, so is the memory price. This trade off is worthy.
